@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Mansi 🎉</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    :root {
+      --pink: #ffb6df;
+      --purple: #c8b6ff;
+      --light: #ffffff;
+      --bg: #f8f4ff;
+      --dark: #1a1a1a;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      transition: background 0.5s, color 0.5s;
+      overflow-x: hidden;
+    }
+
+    /* Floating Hearts Animation */
+    .heart {
+      position: fixed;
+      bottom: -10px;
+      font-size: 20px;
+      animation: floatUp 5s linear infinite;
+      opacity: 0.7;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-700px) scale(1.6); opacity: 0; }
+    }
+
+    header {
+      padding: 70px 20px;
+      background: linear-gradient(135deg, var(--pink), var(--purple));
+      color: white;
+      border-bottom-left-radius: 60px;
+      border-bottom-right-radius: 60px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      font-size: 48px;
+      margin: 0;
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+      animation: fadeIn 1.4s ease;
+    }
+
+    #message p {
+      font-size: 20px;
+      line-height: 1.7;
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    /* Gallery */
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 260px;
+      height: 260px;
+      border-radius: 22px;
+      object-fit: cover;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+      transition: transform 0.4s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.07) rotate(2deg);
+    }
+
+    /* Dark Mode */
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 12px 25px;
+      background: var(--purple);
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: 0.3s;
+      z-index: 999;
+    }
+
+    .toggle-btn:hover {
+      background: var(--pink);
+    }
+
+    .dark-mode {
+      background: #0e0e0e;
+      color: white;
+    }
+
+    .dark-mode #message p {
+      background: #1f1f1f;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <button class="toggle-btn" onclick="toggleMode()">🌙 Theme</button>
+
+  <header>
+    <h1>Happy Birthday Mansi 🎉💗</h1>
+    <h3 style="margin-top:10px; font-weight:300;">Celebrating you — the calm, the joy, the glow you bring 💗✨</h3>
+  </header>
+
+  <section id="message">
+    <h2>💌 A Special Message</h2>
+    <p>
+      Mansi, you're truly an amazing friend. Tumhari kindness, tumhari energy,
+      aur tumhari smile — sab kuch ek alag hi vibe deta hai. Aaj ke din tumhe
+      woh saari khushiyan milni chahiye jo tum dusron ko deti ho. Happy Birthday — keep shining always. 💖✨
+    </p>
+  </section>
+
+  <section id="special">
+    <h2>🌟 You’re Truly One of a Kind</h2>
+    <ul style="list-style:none; padding:0; font-size:20px; line-height:1.9;">
+      <li>✨You care in a way that feels rare and genuine.</li>
+      <li>✨ Your energy makes even small moments memorable.</li>
+      <li>✨ You give the kindest advice.</li>
+    </li>
+    </ul>
+  </section>
+
+
+
+  <script>
+    // Theme Toggle
+    function toggleMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+
+    // Floating Hearts Generator
+    setInterval(() => {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerHTML = '💗';
+      heart.style.left = Math.random() * window.innerWidth + 'px';
+      heart.style.fontSize = 15 + Math.random() * 20 + 'px';
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 5000);
+    }, 450);
+  </script>
+
+</body>
+</html>
